@@ -1,0 +1,32 @@
+{
+    "terminal.integrated.env.linux": {
+        // Unset or clear common Conda-related environment variables
+        "CONDA_SHLVL": "0",
+        "CONDA_PROMPT_MODIFIER": "",
+        "CONDA_DEFAULT_ENV": "",
+        "CONDA_EXE": "",
+        "CONDA_PREFIX": "",
+        "CONDA_PYTHON_EXE": "",
+        // Unset any module-related variables if you use `module load`
+        "MODULEPATH": null,
+        "LOADEDMODULES": null,
+        // Drastically simplify the PATH to reduce chances of finding unwanted libs
+        "PATH": "/usr/bin:/bin:/usr/local/bin",
+        // This is the direct workaround: force Julia's artifact libssl/libcrypto to be found first
+        "LD_LIBRARY_PATH": "/home/santtalainen/.julia/artifacts/1c2814ca8577e0356a6ecf8447364c19e97b86a8/lib",
+        // Keep PYTHON empty for PyCall/Conda.jl
+        "PYTHON": "",
+        // Set Julia threads for REPL
+        "JULIA_NUM_THREADS": "8"
+    },
+    // Julia extension settings
+    "julia.execution.args": ["--project=.", "--threads=8", "--startup-file=no"],
+    "julia.execution.env": {
+        "LD_LIBRARY_PATH": "/home/santtalainen/.julia/artifacts/1c2814ca8577e0356a6ecf8447364c19e97b86a8/lib",
+        "JULIA_NUM_THREADS": "8",
+        "OMP_NUM_THREADS": "8"
+    },
+    // Additional Julia performance settings
+    "julia.enableTelemetry": false,
+    "julia.execution.resultType": "both"
+}

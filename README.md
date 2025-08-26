@@ -1,0 +1,10 @@
+# KernelTomoRecons.jl
+
+Tomographic Reconstruction using Gaussian Reproducing Kernel. Run **main_tomo_recons.jl** or **main_temo_recons.ipynb** for an example. Note that only .jl file can be run on multiple threads to improve performance.
+
+Note that this is a fork of the original repository to test how the kernel reconstruction works in practice.
+
+# Reference
+
+Yun H, Panaretos VM. (2024+) Computerized Tomography and Reproducing Kernels. _SIAM Review (Research Spotlight)_.
+
