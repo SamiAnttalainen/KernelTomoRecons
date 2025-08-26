@@ -4,7 +4,7 @@ Tomographic Reconstruction using Gaussian Reproducing Kernel. Run **main_tomo_re
 
 Note that this is a fork of the original repository to test how the kernel reconstruction works in practice.
 
-Original repository can be found here: [text](https://github.com/HoYUN-stat/KernelTomoRecons/blob/main/src/KernelTomoRecons.jl)
+Original repository can be found here: [Original repository](https://github.com/HoYUN-stat/KernelTomoRecons/blob/main/src/KernelTomoRecons.jl)
 
 # Reference
 
